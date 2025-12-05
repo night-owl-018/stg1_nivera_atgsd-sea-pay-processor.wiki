@@ -27,3 +27,26 @@ docker run --rm \
   -v /mnt/user/SeaPayTemplates:/templates \
   seapay-processor
 
+---
+
+## **4. Click “Save Page”**
+Bottom-right of the editor.
+
+✔ Your Operation Guide will now show **Step 2: Start the Processor**  
+✔ Sidebar will update automatically  
+✔ You don’t need to add a footer unless you want to  
+
+---
+
+# ✅ **You’re Done!**
+
+Once you click **Save**, your Operation Guide will fully include the processor startup instructions.
+
+If you'd like, I can:
+
+- Add a **Step 3 and Step 4 formatting** to match the clean style  
+- Add icons or separators for a more professional look  
+- Add screenshots from Unraid to improve clarity  
+
+Just let me know.
+
